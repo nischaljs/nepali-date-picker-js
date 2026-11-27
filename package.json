@@ -1,0 +1,47 @@
+{
+  "name": "nepali-date-picker-js",
+  "version": "0.1.0",
+  "description": "Offline Nepali date picker and Bikram Sambat (BS) ↔ Gregorian (AD) date converter for JavaScript. Inline and popup calendars with Devanagari input.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./calendar.d.ts",
+      "default": "./calendar.js"
+    },
+    "./picker": {
+      "types": "./picker.d.ts",
+      "default": "./picker.js"
+    }
+  },
+  "files": [
+    "calendar.js",
+    "picker.js",
+    "arithmetic.js",
+    "docs/media/demo.gif",
+    "calendar.d.ts",
+    "picker.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "nepali-date-picker",
+    "nepali-datepicker",
+    "bikram-sambat",
+    "bs-to-ad",
+    "ad-to-bs",
+    "nepali-calendar",
+    "devanagari",
+    "javascript",
+    "date-converter"
+  ],
+  "types": "./calendar.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nischaljs/nepali-date-picker-js.git"
+  },
+  "homepage": "https://github.com/nischaljs/nepali-date-picker-js#readme",
+  "bugs": {
+    "url": "https://github.com/nischaljs/nepali-date-picker-js/issues"
+  }
+}
